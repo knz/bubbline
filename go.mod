@@ -1,6 +1,6 @@
 module github.com/knz/bubbline
 
-go 1.24.2
+go 1.25.0
 
 require (
 	github.com/atotto/clipboard v0.1.4
@@ -38,5 +38,5 @@ require (
 	github.com/rogpeppe/go-internal v1.14.1 // indirect
 	github.com/sahilm/fuzzy v0.1.1 // indirect
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
-	golang.org/x/text v0.31.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
